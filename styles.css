@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 10px;
+  background: #fff;
+  color: #333;
+  max-width: 480px;
+  margin: auto;
+}
+
+.wallet {
+  text-align: center;
+  background: linear-gradient(to right, #f85032, #e73827);
+  padding: 10px;
+  border-radius: 10px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.balance-box h2 {
+  margin: 5px 0;
+}
+
+.countdown {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.timer {
+  font-size: 32px;
+  color: red;
+  font-weight: bold;
+}
+
+.bet-panel h3 {
+  margin-top: 20px;
+}
+
+.buttons, .number-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.green { background: green; color: white; }
+.red { background: red; color: white; }
+.violet { background: purple; color: white; }
+.big { background: orange; color: white; }
+.small { background: dodgerblue; color: white; }
+
+.amount {
+  margin: 10px;
+  text-align: center;
+}
+
+.result-box {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.history {
+  margin-top: 30px;
+}
